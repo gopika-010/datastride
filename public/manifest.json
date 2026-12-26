@@ -1,0 +1,38 @@
+{
+  "name": "Data Stride - Data Science & AI Academy",
+  "short_name": "Data Stride",
+  "description": "Interactive Data Science learning platform with in-browser Python runtime, AI mentorship, interview prep, and live coding exercises.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "background_color": "#0B1220",
+  "theme_color": "#0A84E3",
+  "orientation": "any",
+  "categories": ["education", "developer", "productivity"],
+  "icons": [
+    {
+      "src": "/icon-512.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Learning Journey",
+      "short_name": "Learn",
+      "description": "Jump directly into data science curriculum and exercises",
+      "url": "/",
+      "icons": [{ "src": "/icon-512.svg", "sizes": "512x512" }]
+    },
+    {
+      "name": "Python Lab",
+      "short_name": "Python",
+      "description": "Launch in-browser Python & Pandas workspace",
+      "url": "/",
+      "icons": [{ "src": "/icon-512.svg", "sizes": "512x512" }]
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Light Mode Theme - Data Stride Master Design System */
+:root, [data-theme="light"], .light {
+  --primary-blue: #0A84E3;
+  --primary-dark: #0756B8;
+  --bright-blue: #168CF0;
+  --light-blue: #EAF5FF;
+  --very-light-blue: #F5FAFF;
+  --background: #F8FBFF;
+  --surface: #FFFFFF;
+  --text-primary: #14213D;
+  --text-secondary: #526B8A;
+  --text-muted: #8CA0B8;
+  --border: #DCE8F5;
+  --hover-bg: #E6F3FF;
+  
+  --color-brand: #0A84E3;
+  --color-brand-hover: #0756B8;
+  --color-brand-light: #EAF5FF;
+  --color-brand-border: #DCE8F5;
+  --color-brand-text: #0756B8;
+  
+  --bg-main: #F8FBFF;
+  --bg-secondary: #FFFFFF;
+  --bg-card: #FFFFFF;
+  --bg-elevated: #FFFFFF;
+  --border-subtle: #DCE8F5;
+  
+  --text-main: #14213D;
+  --text-muted: #526B8A;
+
+  --accent-blue: #0A84E3;
+  --accent-sky: #168CF0;
+  --color-teal: #0A84E3;
+  --color-mint: #16A34A;
+}
+
+/* Dark Mode Theme - Data Stride Master Design System */
+.dark, [data-theme="dark"], [data-theme="obsidian"] {
+  --primary-blue: #168CF0;
+  --primary-dark: #3BA0FF;
+  --bright-blue: #3BA0FF;
+  --light-blue: #102A46;
+  --very-light-blue: #111C2E;
+  --background: #0B1220;
+  --surface: #111C2E;
+  --text-primary: #F1F5F9;
+  --text-secondary: #A8B7CC;
+  --text-muted: #8CA0B8;
+  --border: #243650;
+  --hover-bg: #16243A;
+
+  --color-brand: #168CF0;
+  --color-brand-hover: #3BA0FF;
+  --color-brand-light: #102A46;
+  --color-brand-border: #243650;
+  --color-brand-text: #3BA0FF;
+  
+  --bg-main: #0B1220;
+  --bg-secondary: #111C2E;
+  --bg-card: #16243A;
+  --bg-elevated: #16243A;
+  --border-subtle: #243650;
+  
+  --text-main: #F1F5F9;
+  --text-muted: #A8B7CC;
+
+  --accent-blue: #168CF0;
+  --accent-sky: #3BA0FF;
+  --color-teal: #168CF0;
+  --color-mint: #16A34A;
+}
+
+@layer base {
+  *, ::before, ::after {
+    font-family: "Inter", ui-sans-serif, system-ui, sans-serif !important;
+  }
+
+  body {
+    background-color: var(--bg-main, #F8FBFF);
+    color: var(--text-main, #14213D);
+    font-family: "Inter", ui-sans-serif, system-ui, sans-serif !important;
+    overflow-x: hidden;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+}
+
+/* AI Data Lab Grid Background Patterns */
+.lab-grid-bg {
+  background-image: 
+    linear-gradient(to right, rgba(10, 132, 227, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(10, 132, 227, 0.05) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.dark .lab-grid-bg {
+  background-image: 
+    linear-gradient(to right, rgba(22, 140, 240, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(22, 140, 240, 0.05) 1px, transparent 1px);
+}
+
+/* AI Module Cards - Clean surface hierarchy */
+.lab-card {
+  background: #FFFFFF;
+  border: 1px solid #DCE8F5;
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 3px 0 rgba(10, 132, 227, 0.04);
+  transition: all 0.2s ease-in-out;
+  color: #14213D;
+}
+
+.lab-card:hover {
+  border-color: #0A84E3;
+  box-shadow: 0 4px 12px -2px rgba(10, 132, 227, 0.08);
+}
+
+.dark .lab-card {
+  background: #16243A;
+  border: 1px solid #243650;
+  color: #F1F5F9;
+  box-shadow: 0 2px 8px rgba(11, 18, 32, 0.4);
+}
+
+.dark .lab-card:hover {
+  border-color: #168CF0;
+  box-shadow: 0 4px 16px rgba(11, 18, 32, 0.6);
+}
+
+.lab-card-cyan:hover, .lab-card-teal:hover {
+  border-color: #0A84E3;
+}
+
+.dark .lab-card-cyan:hover, .dark .lab-card-teal:hover {
+  border-color: #168CF0;
+}
+
+.lab-card-purple:hover, .lab-card-mint:hover {
+  border-color: #0A84E3;
+}
+
+.dark .lab-card-purple:hover, .dark .lab-card-mint:hover {
+  border-color: #168CF0;
+}
+
+/* Subtle Glowing Accents */
+.glow-blue, .glow-teal {
+  box-shadow: 0 0 12px rgba(10, 132, 227, 0.18);
+}
+
+.glow-cyan, .glow-mint {
+  box-shadow: 0 0 12px rgba(22, 140, 240, 0.2);
+}
+
+/* Text Gradients */
+.text-gradient-cyan, .text-gradient-teal {
+  background: linear-gradient(135deg, #0A84E3 0%, #0756B8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.dark .text-gradient-cyan, .dark .text-gradient-teal {
+  background: linear-gradient(135deg, #F1F5F9 0%, #3BA0FF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-blue, .text-gradient-mint {
+  background: linear-gradient(135deg, #0A84E3 0%, #168CF0 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.dark .text-gradient-blue, .dark .text-gradient-mint {
+  background: linear-gradient(135deg, #F1F5F9 0%, #3BA0FF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Buttons */
+.lab-btn-primary {
+  background: #0A84E3;
+  color: #FFFFFF;
+  font-weight: 600;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 4px rgba(10, 132, 227, 0.2);
+  transition: all 0.2s ease;
+}
+
+.lab-btn-primary:hover {
+  background: #0756B8;
+  box-shadow: 0 2px 8px rgba(7, 86, 184, 0.3);
+}
+
+.dark .lab-btn-primary {
+  background: #168CF0;
+  color: #FFFFFF;
+}
+
+.dark .lab-btn-primary:hover {
+  background: #3BA0FF;
+  color: #0B1220;
+}
+
+.lab-btn-secondary {
+  background: #FFFFFF;
+  border: 1px solid #0A84E3;
+  color: #0756B8;
+  font-weight: 600;
+  border-radius: 0.5rem;
+  transition: all 0.2s ease;
+}
+
+.lab-btn-secondary:hover {
+  background: #EAF5FF;
+  border-color: #0756B8;
+}
+
+.dark .lab-btn-secondary {
+  background: #16243A;
+  border: 1px solid #243650;
+  color: #3BA0FF;
+}
+
+.dark .lab-btn-secondary:hover {
+  background: #102A46;
+  border-color: #168CF0;
+  color: #F1F5F9;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F8FAFC;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: #0B1220;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #E2E8F0;
+  border-radius: 4px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #263449;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2563EB;
+}
+
+/* Hide scrollbar utility for mobile navigation */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

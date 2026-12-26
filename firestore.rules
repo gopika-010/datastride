@@ -1,0 +1,28 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // User accounts
+    match /users/{userId} {
+      allow read: if true;
+      allow write: if true;
+    }
+
+    // Portfolio projects
+    match /portfolios/{portfolioId} {
+      allow read: if true;
+      allow write: if true;
+    }
+
+    // Interview prep records
+    match /interview_preps/{prepId} {
+      allow read: if true;
+      allow write: if true;
+    }
+
+    // Quiz assessment results
+    match /quiz_results/{resultId} {
+      allow read: if true;
+      allow write: if true;
+    }
+  }
+}

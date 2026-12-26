@@ -1,0 +1,71 @@
+{
+  "entities": {
+    "users": {
+      "title": "User Profiles",
+      "description": "User accounts, skill levels, points, and preferences",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "email": { "type": "string" },
+        "avatar": { "type": "string" },
+        "points": { "type": "number" },
+        "streak": { "type": "number" },
+        "level": { "type": "string" },
+        "completedLessons": { "type": "array", "items": { "type": "string" } },
+        "solvedCases": { "type": "array", "items": { "type": "string" } },
+        "createdAt": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["id", "name"]
+    },
+    "portfolios": {
+      "title": "Portfolio Projects",
+      "description": "Saved DataStride portfolio showcase projects",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "slug": { "type": "string" },
+        "datasetId": { "type": "string" },
+        "datasetName": { "type": "string" },
+        "operationType": { "type": "string" },
+        "chartData": { "type": "array" },
+        "chartType": { "type": "string" },
+        "summary": { "type": "string" },
+        "skillTags": { "type": "array", "items": { "type": "string" } },
+        "publishedAt": { "type": "string" }
+      },
+      "required": ["id", "userId", "datasetName"]
+    },
+    "interview_preps": {
+      "title": "Interview Prep Sessions",
+      "description": "User practice answers, scores, and AI feedback",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "questionId": { "type": "string" },
+        "userAnswer": { "type": "string" },
+        "feedback": { "type": "string" },
+        "score": { "type": "number" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "userId", "questionId"]
+    },
+    "quiz_results": {
+      "title": "Skill Assessment Quiz Results",
+      "description": "User quiz results and proficiency metrics",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "score": { "type": "number" },
+        "total": { "type": "number" },
+        "level": { "type": "string" },
+        "takenAt": { "type": "string" }
+      },
+      "required": ["id", "userId", "score"]
+    }
+  }
+}

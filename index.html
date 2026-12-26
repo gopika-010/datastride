@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DataStride</title>
+    <meta name="description" content="Analyze to Actualize - Zero-setup browser-based Data Science learning, interactive Python lab, Data Detective practice, Analyze lab & portfolio showcase." />
+    <!-- PWA Manifest & App Config -->
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="icon" type="image/svg+xml" href="/icon-512.svg" />
+    <link rel="apple-touch-icon" href="/icon-512.svg" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Data Stride" />
+    <meta name="theme-color" content="#0A84E3" />
+    
+    <!-- Pyodide WebAssembly Python Runtime CDN -->
+    <script src="https://cdn.jsdelivr.net/pyodide/v0.26.2/full/pyodide.js"></script>
+    
+    <!-- Plotly JS CDN for interactive Python visualization rendering -->
+    <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+
+    <!-- Google Identity Services -->
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    
+    <!-- Google Fonts for custom pairing -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  </head>
+  <body class="font-sans antialiased selection:bg-[#0A84E3] selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    
+    <!-- PWA Service Worker Registration -->
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then(reg => console.log('Data Stride PWA ServiceWorker active:', reg.scope))
+            .catch(err => console.error('ServiceWorker registration error:', err));
+        });
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0756B8"/>
+      <stop offset="50%" stop-color="#0A84E3"/>
+      <stop offset="100%" stop-color="#00C48C"/>
+    </linearGradient>
+    <linearGradient id="glowGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#000" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  
+  <!-- Rounded App Icon Background -->
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)"/>
+  
+  <!-- Subtle Top Highlight -->
+  <rect width="512" height="256" rx="112" fill="url(#glowGrad)"/>
+  
+  <!-- Graduation Cap / Diamond Icon Center Piece -->
+  <g transform="translate(96, 96)" filter="url(#shadow)">
+    <!-- Data Bars & Neural nodes -->
+    <path d="M160 32 L300 100 L160 168 L20 100 Z" fill="#FFFFFF" fill-opacity="0.95"/>
+    <path d="M70 135 L70 200 C70 245 110 270 160 270 C210 270 250 245 250 200 L250 135 L160 180 Z" fill="#FFFFFF" fill-opacity="0.85"/>
+    <!-- Tassel / Node -->
+    <path d="M295 105 L295 210 L310 215 L310 205 L295 105 Z" fill="#FFD166"/>
+    <circle cx="310" cy="225" r="10" fill="#FFD166"/>
+    
+    <!-- Code / Data Analytics Accent lines -->
+    <rect x="100" y="220" width="30" height="8" rx="4" fill="#0A84E3"/>
+    <rect x="145" y="210" width="30" height="18" rx="4" fill="#0A84E3"/>
+    <rect x="190" y="195" width="30" height="33" rx="4" fill="#0A84E3"/>
+  </g>
+</svg>
