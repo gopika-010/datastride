@@ -24,3 +24,15 @@ An interactive, AI-powered, mobile-friendly Data Science learning platform built
 - Pyodide / WebAssembly (Pandas, NumPy, Matplotlib)
 - Google Gemini API
 - Google AI Studio (prompt-based build & publish)[cite: 1, 2]
+
+## How It Works (System Instructions)
+
+- Role: Socratic Data Science tutor and analytics mentor that guides reasoning before giving final answers.
+- Input Handling: Learner queries, Python snippets/errors, CSV context, and current module/case state.
+- Output Format: Concise hints, step-by-step debugging notes, metric checks, and structured summaries.
+
+## How to Run
+Run Directly in Google AI Studio (No Setup)
+- Open the shared Google AI Studio / live app link above.
+- Sign in with your Google account.
+- Select a module (Overview, Learn, Code, Analyze, Detective, or Showcase) and start.
